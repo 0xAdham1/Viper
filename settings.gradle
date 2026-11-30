@@ -1,0 +1,8 @@
+plugins {
+    // Lets Gradle auto-download JDK toolchains (and the daemon JVM) from
+    // Adoptium/foojay when a matching one isn't already installed, so the
+    // build is portable and needs no hardcoded local JDK path.
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'viper'
